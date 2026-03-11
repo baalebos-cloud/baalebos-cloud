@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Oluwadare Tobi Jayeola
 
-🌩️ Cloud Enthusiast | AWS Certified | Linux Admin | DevOps Learner  
+🌩️ Associate Cloud & DevOps Engineer| Infrastructure as Code | CI/CD Pipelines | Building Self-Managed PaaS | Certified Data Science/Machine Learning  
 📍 Ado-Ekiti, Nigeria  
 📧 hello@baalebos.com.ng  
 🔗 [LinkedIn](https://www.linkedin.com/in/oluwadare-jayeola-6874591b4)
@@ -10,11 +10,14 @@
 - Linux & Ubuntu Administration
 - Networking & IP Configuration
 - Git, GitHub, Bash, Python (basic)
-
+- System Network installation Engineer
+- Data Science/Machine Learning
+- 
 🛠️ Projects
 - **Starlink Cloud Setup** – Configured Starlink for cloud access and real-time monitoring  
 - **AWS Resource Deployment** – EC2, S3, IAM, RDS with cost monitoring  
 - **Linux Networking Lab** – User management, firewall, and system monitoring on Ubuntu
+- BUilding-Self-Managed PaaS
 
 📚 Currently Learning
 - AWS Solutions Architect Associate
