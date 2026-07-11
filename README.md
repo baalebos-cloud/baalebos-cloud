@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Oluwadare Tobi Jayeola
 
-🌩️ Associate Cloud & DevOps Engineer| Infrastructure as Code | CI/CD Pipelines | Building Self-Managed PaaS | Certified Data Science/Machine Learning  
+🌩️ Cloud & DevOps Engineer| MLOps Engineer | Infrastructure as Code | CI/CD Pipelines | Building Self-Managed PaaS | Certified Data Science/Machine Learning  
 📍 Ado-Ekiti, Nigeria  
-📧 hello@baalebos.com.ng  
+📧 baalebos@townscribe.org
 🔗 [LinkedIn](https://www.linkedin.com/in/oluwadare-jayeola-6874591b4)
 
 🚀 Skills
