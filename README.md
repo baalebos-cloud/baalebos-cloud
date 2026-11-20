@@ -12,12 +12,12 @@ I'm a DevOps and MLOps Engineer with hands-on production experience across the f
 
 I build things that work in production, not just locally. I ship, document, and iterate.
 
-- 🔭 Currently: MLOps Engineer at **Learn2Earn** · Senior AI Trainer at **micro1**
+- 🔭 Currently: MLOps Engineer at **Learn2Earn** · Senior AI Trainer at **micro1** · Generalist at **Mercor**
 - 🌱 Actively deepening: PyTorch · Hugging Face Transformers · AWS SAA
 - 📦 Published: [`baalebos-ai`](https://pypi.org/project/baalebos-ai) on PyPI — multi-provider LLM gateway
 - ☁️ Certified: AWS Certified Cloud Practitioner (CLF-C02) · AWS GenAI · 3MTT Data Science/ML
 - 📫 Reach me: jayeolaoluwadamilare@gmail.com
-- 🌐 Links: [LinkedIn](https://linkedin.com/in/oluwadare-jayeola-6874591b4) · [TownScribe](https://townscribe.org) · [AI Assistant](https://ai.baalebo.xyz)
+- 🌐 Links: [LinkedIn](https://linkedin.com/in/oluwadare-jayeola-6874591b4) · [TownScribe](https://townscribe.org) · [AI Powered Video Platform](https://video.baalebo.xyz) · [Tailoraid](https://fashion-hub-tawny.vercel.app) · [Baalebos Cloud](https://www.baalebo.xyz)
 
 ---
 
@@ -69,7 +69,7 @@ AI-powered resume optimization and job hunting platform.
 
 ---
 
-### 🌐 [TownScribe](https://github.com/baalebos-cloud/townscribe) — [townscribe.org](https://townscribe.org)
+### 🌐 [TownScribe](https://github.com/baalebos-cloud/townscribe) — [townscribe.org](https://news.townscribe.org)
 Edge-native publishing platform built entirely on Cloudflare Workers.
 - TypeScript Workers — authentication system (PBKDF2, D1, sessions), push notifications (VAPID, KV, Web Push API)
 - Zero backend server · Zero cold starts · Production traffic
