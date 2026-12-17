@@ -1,6 +1,6 @@
 # Oluwadare Tobi Jayeola — baalebos-cloud
 
-**MLOps Engineer · DevOps Engineer · Software Engineer**
+**AI Engineer · MLOps Engineer · DevOps Engineer · Software Engineer**
 
 Building AI systems, cloud infrastructure, and production software from Nigeria.
 
